@@ -14,6 +14,7 @@ ui <- navbarPage("Visual acuity converter",
                            margin-left:10px; width: 100%;
                        }")),
   tags$script(src = "enter_button.js"),
+  tags$script(src = "links.js"),
   # useShinyjs(),
 
   tabPanel(
